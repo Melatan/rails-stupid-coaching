@@ -1,0 +1,14 @@
+<div class="mt-3 mx-3">
+<h2>Stupid Coaching</h2>
+</div>
+<div class="cadre-question" style="width: 600px;">
+  <strong>Ci-dessous la question posée : </strong>
+  <p>- <em><%= @question%></em></p><br>
+</div>
+<div class="cadre-answer" style="width: 600px;">
+  <strong>La réponse : </strong>
+  <p>- <em><%= @answer%></em></p><br>
+</div>
+<div class="previous">
+  <%= link_to "Ask a new question", ask_path %>
+</div>
